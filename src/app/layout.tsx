@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Revolut 3D',
+  title: 'Revolut',
   description: 'Interactive 3D website for Revolut, a global financial super-app.',
 };
 

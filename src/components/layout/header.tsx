@@ -28,7 +28,7 @@ export default function Header() {
         <div className="mr-4 flex items-center">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <DollarSign className="h-6 w-6 text-primary" />
-            <span className="font-bold">Revolut 3D</span>
+            <span className="font-bold">Revolut</span>
           </Link>
         </div>
         <div className="flex flex-1 items-center justify-end">
@@ -55,7 +55,7 @@ export default function Header() {
                 <div className="flex items-center justify-between">
                     <Link href="/" className="flex items-center space-x-2" onClick={() => setIsMobileMenuOpen(false)}>
                         <DollarSign className="h-6 w-6 text-primary" />
-                        <span className="font-bold">Revolut 3D</span>
+                        <span className="font-bold">Revolut</span>
                     </Link>
                     <Button variant="ghost" size="icon" onClick={() => setIsMobileMenuOpen(false)}>
                         <X className="h-5 w-5" />

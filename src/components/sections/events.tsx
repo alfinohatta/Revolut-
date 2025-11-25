@@ -11,7 +11,7 @@ const events = [
     description: 'A deep dive into our next-gen financial rendering pipeline. We’ll showcase our path-tracing technology and discuss the future of decentralized, photorealistic banking.',
   },
   {
-    title: 'Revolut 3D: Shader Workshop',
+    title: 'Revolut: Shader Workshop',
     date: 'April 22, 2025',
     location: 'Berlin, Germany',
     description: 'A hands-on workshop for developers. Learn to write custom shaders for financial instruments, access our material graph, and collaborate with our core rendering team.',
