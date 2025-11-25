@@ -1,26 +1,26 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Calendar, MapPin, Users } from 'lucide-react';
+import { Calendar, MapPin } from 'lucide-react';
 import Link from 'next/link';
 
 const events = [
   {
-    title: 'Fintech Demystified: A Beginner\'s Guide',
-    date: 'November 5, 2024',
+    title: 'Future of Finance: Web3 & DeFi',
+    date: 'November 12, 2024',
     location: 'Online Webinar',
-    description: 'Join our experts for a free webinar covering the latest trends and innovations in financial technology. Perfect for students and professionals alike.',
+    description: 'Dive deep into the world of decentralized finance and Web3 with our leading product managers. Explore how these technologies are shaping the next generation of financial services.',
   },
   {
-    title: 'Revolut Community Meetup: Berlin',
-    date: 'November 21, 2024',
-    location: 'Berlin, Germany',
-    description: 'An exclusive evening of networking with the Revolut team and fellow users. Get a sneak peek at upcoming features and share your feedback.',
+    title: 'Revolut Innovators Meetup: London',
+    date: 'November 28, 2024',
+    location: 'London, UK',
+    description: 'Connect with fellow Revolut power-users and our development team. Get hands-on with unreleased features and help shape the future of the Revolut app.',
   },
   {
-    title: 'Global Wealth Management Summit',
-    date: 'December 10, 2024',
-    location: 'Virtual Conference',
-    description: 'A full-day virtual summit featuring keynote speakers from the world\'s leading financial institutions, discussing the future of wealth and investing.',
+    title: 'Global Payments Masterclass',
+    date: 'December 15, 2024',
+    location: 'Virtual Workshop',
+    description: 'A practical workshop for freelancers and small businesses on optimizing international payments, minimizing fees, and managing multi-currency accounts effectively.',
   },
 ];
 
@@ -30,10 +30,10 @@ export default function Events() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Connect and Learn at Our Events
+            Where Finance Meets the Future
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            From local meetups to global summits, our events are designed to bring our community together and foster financial knowledge.
+            Join our exclusive events to gain insights from industry leaders, network with innovators, and get a firsthand look at the future we're building.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -57,7 +57,7 @@ export default function Events() {
               </CardContent>
               <CardFooter>
                 <Button variant="outline" className="w-full" asChild>
-                  <Link href="#">Learn More & Register</Link>
+                  <Link href="#">Reserve Your Spot</Link>
                 </Button>
               </CardFooter>
             </Card>

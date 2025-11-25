@@ -7,24 +7,20 @@ import {
 
 const faqs = [
   {
-    question: 'Is Revolut a real bank?',
-    answer: 'Yes, Revolut Bank UAB is a licensed bank in the European Union, regulated by the Bank of Lithuania and the European Central Bank. In other regions, Revolut operates under various licenses to provide financial services, working with partner banks to protect your funds.',
+    question: 'How does Revolut protect my money?',
+    answer: 'Your security is our top priority. We use cutting-edge fraud detection systems, including machine learning algorithms and a dedicated security team. In jurisdictions like the EU and UK, your eligible deposits are protected by deposit guarantee schemes. In others, we use safeguarding in accounts at top-tier banks, meaning your money is always kept separate from our own.',
   },
   {
-    question: 'Is my money safe with Revolut?',
-    answer: 'Your money is protected by industry-leading, multi-layered security systems. As a licensed bank in the EU, deposits are insured up to €100,000 under the deposit guarantee scheme. For other regions, we safeguard your funds in segregated accounts at top-tier banks.',
+    question: 'What are the real benefits of using Revolut abroad?',
+    answer: 'Traditional banks often charge high foreign transaction fees and offer poor exchange rates. With Revolut, you can spend in over 150 currencies at the real-time interbank exchange rate, with no hidden fees on weekdays (a small markup applies on weekends). It means more of your money stays in your pocket, making travel significantly cheaper.',
   },
   {
-    question: 'Can I use Revolut when I travel?',
-    answer: 'Absolutely! Revolut is designed for travelers. You can spend in over 150 currencies at the real exchange rate, with low fees. Many of our plans also include travel insurance, lounge access, and other perks to make your journey smoother.',
+    question: 'Is it difficult to switch to Revolut?',
+    answer: 'Not at all! Opening an account takes just a few minutes through our app. You can top up instantly with your existing debit card and start spending right away with a virtual card. We provide you with local account details (like an IBAN for Europe) to easily receive your salary or other payments.',
   },
   {
-    question: 'How do I get started with Revolut?',
-    answer: 'Getting started is easy! Simply download the Revolut app from the App Store or Google Play, sign up in minutes with your phone number and a valid ID, and you can start using your account right away. You can top up your account with a card or bank transfer.',
-  },
-  {
-    question: 'What makes Revolut different from a traditional bank?',
-    answer: 'Revolut is a financial technology company, not a traditional bank. This means we can innovate faster and offer a wider range of digital-first services like crypto trading, commission-free stock trading, and instant payments, all within a single, user-friendly app.',
+    question: 'Can I really invest in stocks and crypto with Revolut?',
+    answer: 'Yes. We believe everyone should have access to wealth-building tools. Revolut allows you to invest in fractional shares of global companies, cryptocurrencies, and commodities, starting from just $1. It\'s a simple, low-cost way to start building a diversified investment portfolio. Capital at risk.',
   },
 ];
 
@@ -34,10 +30,10 @@ export default function Faq() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Your Questions, Answered
+            Clearing Up Your Curiosities
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Find answers to common questions about our services, security, and how to get started.
+            We believe in complete transparency. Here are straightforward answers to some of the most common questions our users have.
           </p>
         </div>
         <div className="max-w-3xl mx-auto">

@@ -7,14 +7,14 @@ export default function Careers() {
       <div className="container">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Build the Future of Finance With Us
+            Join the Financial Revolution
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            We are a diverse, global team of innovators, dreamers, and doers who are passionate about building the future of finance. We hire the best and brightest, and we empower them to make a real impact. If you're excited by the challenge of revolutionizing an industry and want to be part of a fast-paced, high-growth company, we want to hear from you.
+            We're not just building a product; we're creating a movement. Our team is made up of relentless problem-solvers and ambitious thinkers from every corner of the globe, united by a mission to create a radically better financial world. If you thrive on challenges, question the status quo, and want your work to make a tangible difference for millions, you'll fit right in.
           </p>
           <div className="mt-10">
             <Button size="lg" asChild>
-              <Link href="#">Explore Our Open Roles</Link>
+              <Link href="#">Discover Your Next Role</Link>
             </Button>
           </div>
         </div>
