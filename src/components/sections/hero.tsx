@@ -7,17 +7,17 @@ export default function Hero() {
       <div className="absolute inset-0 bg-black/50" />
       <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center text-white">
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline">
-          Experience Financial Fluidity
+          The Global Economy in Your Pocket
         </h1>
         <p className="mt-6 max-w-3xl text-lg text-neutral-200 sm:text-xl">
-          Move beyond traditional banking. We've engineered a unified financial platform that adapts to your life, whether you're sending funds across the street or across the globe, investing for the future, or managing daily expenses. This is finance, reimagined for a connected world.
+          We are redefining what's possible in personal and business finance. Our platform provides a seamless, secure, and cost-effective way to manage your money worldwide, breaking down barriers and opening up new opportunities for everyone, everywhere.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <Button size="lg" asChild>
-            <Link href="#contact">Create Your Account</Link>
+            <Link href="#contact">Join the Financial Revolution</Link>
           </Button>
           <Button size="lg" variant="outline" className="bg-transparent text-white border-white hover:bg-white hover:text-black">
-            <Link href="#services">Explore Core Services</Link>
+            <Link href="#services">See Our Features</Link>
           </Button>
         </div>
       </div>

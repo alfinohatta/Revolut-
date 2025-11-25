@@ -4,10 +4,10 @@ export default function About() {
       <div className="container">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Our Mission: A World Without Financial Borders
+            Our Vision: Financial Empowerment for All
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            Revolut started with a core conviction: the global economy should be accessible to everyone, not just a select few. We are dismantling the opaque systems of old finance, replacing exorbitant fees and slow transfers with a transparent, instant, and interconnected experience. Every feature we build is a step toward a world where your money moves as freely as you do.
+            We believe that financial services should be a utility, not a luxury. Our mission is to build a single, cohesive platform that gives individuals and businesses the power to control their finances with unparalleled ease and efficiency. We are committed to radical transparency and continuous innovation to serve our global community.
           </p>
         </div>
       </div>

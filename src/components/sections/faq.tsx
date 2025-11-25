@@ -7,20 +7,20 @@ import {
 
 const faqs = [
   {
-    question: 'How is my money protected if Revolut is not a traditional bank?',
-    answer: 'Your funds are secured through a process called "safeguarding." This means your money is held in dedicated accounts at our partner banks, completely separate from our own operational funds. In the EU and UK, eligible deposits are also covered by national deposit guarantee schemes up to €100,000.',
+    question: 'Is Revolut a real bank?',
+    answer: 'In many regions, yes. Revolut Bank UAB is a licensed bank in the European Union. In other regions like the UK and US, we operate as a financial technology company under specific regulations, using partner banks to hold customer funds via safeguarding.',
   },
   {
-    question: 'What happens if I lose my phone? Can someone access my account?',
-    answer: 'Your account is protected by multiple layers of security. Access requires your passcode, fingerprint, or facial recognition. If your phone is lost, you can instantly block your account by logging in on another device or contacting our support. Your funds remain secure.',
+    question: 'How do you make money if your fees are so low?',
+    answer: 'Our business model is diversified. We generate revenue from subscription fees (Premium and Metal), payment processing fees for businesses, interchange fees from card transactions, and providing ancillary services like insurance and wealth management.',
   },
   {
-    question: 'Are there any hidden fees for exchanging currency?',
-    answer: 'Transparency is a cornerstone of our service. We show you the real-time exchange rate before you confirm any transaction. We don\'t add a markup on weekdays for most currencies (a small, fixed percentage fee applies on weekends to account for market volatility). Any fee is clearly displayed upfront.',
+    question: 'Can I use Revolut to get paid by my employer?',
+    answer: 'Absolutely. You can receive your salary directly into your Revolut account. Simply provide your employer with your local account details (like an IBAN for Europe or account/routing number for the US), which you can find in the app.',
   },
   {
-    question: 'How does "Capital at risk" apply to investments?',
-    answer: 'This is a standard advisory for all investment products. It means that the value of your investments (stocks, crypto, etc.) can go down as well as up, and you could get back less than you invested. Unlike a savings account, investment returns are not guaranteed.',
+    question: 'What does it mean that the value of investments can go down?',
+    answer: 'This is a fundamental principle of investing, often referred to as market risk. Unlike cash in a savings account, the value of stocks, commodities, or cryptocurrencies fluctuates based on market demand. It is possible to lose some or all of your initial investment.',
   },
 ];
 
@@ -30,10 +30,10 @@ export default function Faq() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Your Questions, Answered with Clarity
+            Frequently Asked Questions
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We aim for absolute transparency in everything we do. Here are detailed answers to the important questions we are often asked.
+            Clarity and transparency are core to our mission. Here are straightforward answers to some common inquiries.
           </p>
         </div>
         <div className="max-w-3xl mx-auto">

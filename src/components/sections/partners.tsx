@@ -13,10 +13,10 @@ export default function Partners() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Built on an Ecosystem of Trust
+            Powering Global Commerce Together
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Our platform's integrity and reliability are reinforced by our deep integrations with the world's foremost financial technology and payment processing networks.
+            We collaborate with leading technology and financial infrastructure providers to ensure a seamless, secure, and universally compatible payment experience for all our users.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-6 items-center">

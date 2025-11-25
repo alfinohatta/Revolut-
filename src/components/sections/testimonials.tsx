@@ -3,19 +3,19 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    quote: "As a digital nomad, Revolut is indispensable. I manage five different currency balances seamlessly and the travel insurance saved me when my flight was cancelled. I never leave home without it.",
-    name: "Elena Vasi",
-    title: "Remote Developer",
+    quote: "Switching my freelance business to Revolut cut my international payment fees by 90%. The multi-currency accounts are a game-changer for anyone with global clients.",
+    name: "Marcus Holloway",
+    title: "UX Consultant",
   },
   {
-    quote: "I finally dipped my toes into stock investing thanks to Revolut. The app made it so simple and accessible. Watching my small investments grow has been incredibly empowering.",
-    name: "Ben Carter",
-    title: "Graphic Designer",
+    quote: "The single-use virtual cards are my go-to for online shopping. It's a simple feature that provides incredible peace of mind against data breaches. I feel so much safer.",
+    name: "Jia Li",
+    title: "E-commerce Entrepreneur",
   },
   {
-    quote: "The cashback from my Metal card covers my subscription fee and then some. It’s a no-brainer. The card feels amazing and the benefits are practical and valuable. Highly recommended.",
-    name: "Aisha Khan",
-    title: "Project Manager",
+    quote: "As a family, we use Revolut Junior to teach our kids about money. They love having their own card, and we love the control and visibility it gives us over their spending.",
+    name: "David Chen",
+    title: "Parent & Software Engineer",
   },
 ];
 
@@ -25,10 +25,10 @@ export default function Testimonials() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            From the People We Serve
+            Real Stories, Real Impact
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Our motivation comes from the success and satisfaction of our 40-million-strong global community. Here are some of their stories.
+            Our greatest achievements are the financial goals our customers reach. We are proud to be a part of their journey.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
