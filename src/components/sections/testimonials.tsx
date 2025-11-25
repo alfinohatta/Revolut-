@@ -4,18 +4,18 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 const testimonials = [
   {
     quote: "The global illumination model for my assets is mind-blowing. I can see the financial 'light' of my US stocks casting a subtle but realistic reflection on my European bonds. It's finance imitating life.",
-    name: "Javier Solis",
-    title: "Lighting Artist",
+    name: 'Javier Solis',
+    title: 'Lighting Artist',
   },
   {
     quote: "I used to see my portfolio as a spreadsheet. Now, I see it as a complex procedural structure. The ability to add tessellation and displacement maps to my risk models has given me an entirely new level of control.",
-    name: "Yuki Tanaka",
-    title: "Technical Director",
+    name: 'Yuki Tanaka',
+    title: 'Technical Director',
   },
   {
     quote: "The path-traced rendering with caustics is not just a feature; it’s a paradigm shift. Seeing my cashback rendered as actual light refractions from my spending has made my financial activity feel tangible and real.",
-    name: "Chloe Dubois",
-    title: "VFX Compositor",
+    name: 'Chloe Dubois',
+    title: 'VFX Compositor',
   },
 ];
 
