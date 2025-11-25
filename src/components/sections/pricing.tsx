@@ -5,46 +5,46 @@ import Link from 'next/link';
 
 const pricingTiers = [
   {
-    name: 'Standard',
+    name: 'Standard Mesh',
     price: 'Free',
     frequency: '',
-    description: 'The essentials for managing your money globally.',
+    description: 'A low-poly framework for your essential financial rendering.',
     features: [
-      'Free multi-currency account',
-      'Spend in 150+ currencies at the interbank rate',
-      'Commission-free stock trading (limits apply)',
-      'Budgeting and analytics tools',
+      'Basic multi-currency wireframe',
+      'Standard-definition global spending',
+      'Commission-free stock trading (vertex limits apply)',
+      'Basic analytical rendering tools',
     ],
-    cta: 'Get Started',
+    cta: 'Start Building',
   },
   {
-    name: 'Premium',
+    name: 'HD Texture Pack',
     price: '$7.99',
     frequency: '/month',
-    description: 'Upgrade your lifestyle with travel and financial perks.',
+    description: 'Upgrade your financial world with high-resolution textures.',
     features: [
       'All Standard features, plus:',
-      'Higher limits for no-fee currency exchange',
-      'Overseas travel and medical insurance',
-      'Priority 24/7 customer support',
-      'Exclusive card designs',
+      'Higher resolution for no-fee currency exchange',
+      'Procedurally generated travel insurance textures',
+      'Priority rendering in support queues',
+      'Exclusive metallic card shaders',
     ],
-    cta: 'Upgrade to Premium',
+    cta: 'Apply HD Textures',
     featured: true,
   },
   {
-    name: 'Metal',
+    name: 'Real-Time Ray Tracing',
     price: '$16.99',
     frequency: '/month',
-    description: 'The ultimate Revolut experience with exclusive benefits.',
+    description: 'The ultimate immersive experience with photorealistic lighting.',
     features: [
-      'All Premium features, plus:',
-      'An 18g solid reinforced metal card',
-      'Cashback on all your card payments',
-      'Unlimited commission-free stock trading',
-      'Complimentary lounge access for you and a friend',
+      'All HD features, plus:',
+      'A solid 18g ray-traced metal card',
+      'Dynamic reflections (cashback) on all payments',
+      'Unlimited, un-throttled stock trading simulation',
+      'Global illumination for you and a friend in airport lounges',
     ],
-    cta: 'Go Metal',
+    cta: 'Enable Ray Tracing',
   },
 ];
 
@@ -54,10 +54,10 @@ export default function Pricing() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Find the Perfect Plan for You
+            Choose Your Rendering Fidelity
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Simple, transparent pricing. No surprises. Choose a plan that matches your financial journey.
+            Transparent pricing for your financial engine. No hidden polygons. Select a plan that defines the resolution of your financial universe.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

@@ -3,19 +3,19 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    quote: "Revolut has completely transformed how I handle my finances while traveling. The exchange rates are unbeatable, and having a local account in multiple countries is incredible.",
-    name: "Alex Thompson",
-    title: "Digital Nomad & Photographer",
+    quote: "It felt like switching from a 2D map to a full 3D globe. Seeing my international funds move in real-time with realistic exchange rates is a game-changer for my nomadic lifestyle.",
+    name: "Marco Vega",
+    title: "3D Environment Artist",
   },
   {
-    quote: "The budgeting tools are so intuitive. I finally feel in control of my spending. Plus, the disposable virtual cards make me feel so much more secure when shopping online.",
-    name: "Samantha Ruiz",
-    title: "Freelance Graphic Designer",
+    quote: "The asset modeling tools are incredible. I'm not just looking at a list of stocks; I'm building a virtual portfolio, stress-testing its structure, and watching it evolve. It’s financial architecture.",
+    name: "Aisha Khan",
+    title: "Project Manager",
   },
   {
-    quote: "Investing in stocks used to feel so intimidating, but Revolut makes it incredibly easy and accessible. I started with a small amount and have been growing my portfolio ever since.",
-    name: "Ben Carter",
-    title: "Student & Aspiring Investor",
+    quote: "I used to be intimidated by investing. Now I feel like I'm playing a high-fidelity simulation where I can make decisions with clarity. The 'ray-traced' cashback is a brilliant touch!",
+    name: "Leo Kim",
+    title: "UX Designer & Real-time Visualizer",
   },
 ];
 
@@ -25,10 +25,10 @@ export default function Testimonials() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Loved by Millions, Worldwide
+            Real Feedback from Digital Architects
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Don't just take our word for it. Hear from customers who are using Revolut to build a better financial future.
+            Don't just take our schematic for it. Hear from users who are rendering their financial futures with Revolut 3D.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

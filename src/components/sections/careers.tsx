@@ -7,14 +7,14 @@ export default function Careers() {
       <div className="container">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Help Us Build the Future of Finance
+            Help Us Architect the Future of Finance
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            We're a team of passionate and ambitious people on a mission to change the way the world does money. If you're driven, curious, and want to make a real impact, we want to hear from you. Explore our open roles and join the financial revolution.
+            We are a team of digital architects, engineers, and designers building the next dimension of finance. If you are driven, curious, and want to make a real-world impact with virtual tools, we want to hear from you. Explore our open roles and join the financial reconstruction.
           </p>
           <div className="mt-10">
             <Button size="lg" asChild>
-              <Link href="#">Explore Open Roles</Link>
+              <Link href="#">Browse Blueprints</Link>
             </Button>
           </div>
         </div>

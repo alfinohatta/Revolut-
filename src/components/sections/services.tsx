@@ -4,18 +4,18 @@ import { Globe, LineChart, Lock } from 'lucide-react';
 const services = [
   {
     icon: <Globe className="h-10 w-10 text-primary" />,
-    title: 'Global Spending & Transfers',
-    description: 'Get a multi-currency account to spend abroad in over 150 currencies with the real exchange rate. Send money internationally with low, transparent fees. It’s your money, border-free.',
+    title: 'Holographic Global View',
+    description: 'Project a real-time, 3D map of your multi-currency accounts. Watch as funds move across textured landscapes, rendered with accurate exchange rates and transparent transactional data.',
   },
   {
     icon: <LineChart className="h-10 w-10 text-primary" />,
-    title: 'Trading & Investments',
-    description: 'Start building your wealth from just $1. Invest in stocks, crypto, and commodities effortlessly. We provide the tools and insights to help you make smarter investment decisions. Capital at risk.',
+    title: 'Asset Architectural Modeling',
+    description: 'Construct and visualize your investment portfolio as a dynamic 3D structure. Analyze market physics, stress-test your assets, and watch your wealth architecture grow in real-time. Capital is a material at risk.',
   },
   {
     icon: <Lock className="h-10 w-10 text-primary" />,
-    title: 'Uncompromising Security',
-    description: "Your security is our top priority. We use cutting-edge fraud protection systems, customizable security features like freezable cards, and disposable virtual cards for your peace of mind.",
+    title: 'Multi-Layered Security Rendering',
+    description: "Your security is rendered with multiple layers of protection. We use cryptographic textures, biometric wireframes, and real-time threat simulation to create an impenetrable digital fortress for your funds.",
   },
 ];
 
@@ -25,10 +25,10 @@ export default function Services() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            One App, All Things Money
+            A Hyper-Realistic Financial Toolkit
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            From everyday spending to long-term investing, we've engineered a suite of services to give you complete financial control.
+            From basic wireframes to complex financial simulations, our services are designed to give you an unprecedented sense of control and realism.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
