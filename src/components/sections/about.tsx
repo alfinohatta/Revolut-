@@ -4,10 +4,10 @@ export default function About() {
       <div className="container">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Our Mission: Achieve Photorealism in Financial Interaction
+            Our Mission: Engineering a Physically-Based Financial Reality
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            We are dedicated to eliminating the uncanny valley of digital finance. Our purpose is to render your financial world with such high fidelity that it becomes indistinguishable from reality. We use advanced path-tracing algorithms and global illumination models to craft a truly believable and intuitive financial environment.
+            Our mandate is to transcend traditional financial interfaces by constructing a physically-based reality for your assets. We employ sophisticated ray-tracing, real-time global illumination, and procedural texturing to simulate the intricate interplay of market forces. This isn't just data visualization; it's a high-fidelity digital twin of your financial world, rendered with unparalleled accuracy and depth.
           </p>
         </div>
       </div>
