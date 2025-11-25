@@ -3,7 +3,6 @@ import Footer from '@/components/layout/footer';
 import Hero from '@/components/sections/hero';
 import About from '@/components/sections/about';
 import Services from '@/components/sections/services';
-import Collections from '@/components/sections/collections';
 import Pricing from '@/components/sections/pricing';
 import Testimonials from '@/components/sections/testimonials';
 import Partners from '@/components/sections/partners';
@@ -11,7 +10,6 @@ import Events from '@/components/sections/events';
 import Faq from '@/components/sections/faq';
 import Careers from '@/components/sections/careers';
 import Contact from '@/components/sections/contact';
-import AiRecommender from '@/components/sections/ai-recommender';
 
 export default function Home() {
   return (
@@ -21,9 +19,7 @@ export default function Home() {
         <Hero />
         <About />
         <Services />
-        <Collections />
         <Pricing />
-        <AiRecommender />
         <Testimonials />
         <Partners />
         <Events />
