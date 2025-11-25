@@ -6,40 +6,43 @@ import Link from 'next/link';
 const pricingTiers = [
   {
     name: 'Standard',
-    price: '$0',
-    frequency: '/month',
-    description: 'For those who want to get started with smarter spending.',
+    price: 'Free',
+    frequency: '',
+    description: 'Perfect for getting started with smarter spending and saving.',
     features: [
-      'Free UK & Euro account',
-      'Spend in 150+ currencies',
-      'Crypto exchange from $1',
+      'Free UK & Euro IBAN account',
+      'Spend in 150+ currencies at the interbank rate',
+      'Low-fee crypto and commodity trading',
+      '24/7 in-app support',
     ],
-    cta: 'Sign Up Now',
+    cta: 'Get Started for Free',
   },
   {
     name: 'Premium',
     price: '$7.99',
     frequency: '/month',
-    description: 'For those who want to unlock global benefits.',
+    description: 'Unlock more benefits and higher limits for your global lifestyle.',
     features: [
-      'Everything in Standard',
-      'Higher limits on exchanges',
-      'Overseas medical insurance',
-      'Global express delivery',
+      'Everything in Standard, plus:',
+      'Higher limits on fee-free currency exchange',
+      'Overseas medical and travel insurance',
+      'Discounted airport lounge access',
+      'Priority customer support',
     ],
-    cta: 'Choose Premium',
+    cta: 'Upgrade to Premium',
     featured: true,
   },
   {
     name: 'Metal',
     price: '$16.99',
     frequency: '/month',
-    description: 'For those who want the ultimate Revolut experience.',
+    description: 'The ultimate Revolut experience with exclusive rewards.',
     features: [
-      'Everything in Premium',
-      'Exclusive metal card',
-      'Cashback on card payments',
-      '5 free stock trades per month',
+      'Everything in Premium, plus:',
+      'Exclusive 18g solid metal card',
+      'Up to 1% cashback on all card payments',
+      'Commission-free stock trading (limits apply)',
+      'Complimentary lounge access for you and a friend',
     ],
     cta: 'Go Metal',
   },
@@ -51,10 +54,10 @@ export default function Pricing() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Find the Perfect Plan for You
+            Flexible Plans for Every Need
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Simple pricing for everyone. Choose the plan that fits your financial journey.
+            From everyday spending to building long-term wealth, we have a plan that fits your financial journey. All transparently priced.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

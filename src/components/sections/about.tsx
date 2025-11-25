@@ -7,7 +7,7 @@ export default function About() {
             One App, All Things Money
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            Revolut is a global financial super-app that is radically improving the way you manage and grow your money. We're building a platform so easy to use and intuitive that you'll never want to use another financial app again. From everyday spending to saving and investing for your future, Revolut gives you the tools to do it all with confidence.
+            From easy money management, to travel perks and investments, Revolut is a global financial super-app that is radically improving the way you manage and grow your money. We're building a platform so easy to use and intuitive that you'll never want to use another financial app again. Join over 40 million customers worldwide who trust Revolut to handle their finances with speed, security, and style.
           </p>
         </div>
       </div>

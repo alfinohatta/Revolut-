@@ -1,21 +1,21 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { CreditCard, Landmark, Coins } from 'lucide-react';
+import { CreditCard, Landmark, Coins, Globe, ShieldCheck, TrendingUp } from 'lucide-react';
 
 const services = [
   {
-    icon: <Landmark className="h-10 w-10 text-primary" />,
-    title: 'Global Payments',
-    description: 'Send and receive money instantly in over 200 countries. Transfer funds to friends or pay bills with just a few taps.',
-  },
-  {
-    icon: <Coins className="h-10 w-10 text-primary" />,
-    title: 'Crypto Trading',
-    description: 'Buy, sell, and hold cryptocurrencies like Bitcoin and Ethereum. Start investing with as little as $1.',
+    icon: <Globe className="h-10 w-10 text-primary" />,
+    title: 'Global Accounts',
+    description: 'Hold and exchange 30+ currencies in-app. Send and receive money internationally with low fees and great exchange rates.',
   },
   {
     icon: <CreditCard className="h-10 w-10 text-primary" />,
-    title: 'Smart Cards',
-    description: 'Get virtual and physical cards with advanced security features. Freeze your card, set spending limits, and more, all from the app.',
+    title: 'Smarter Cards',
+    description: 'Get virtual and physical cards with advanced security. Freeze cards, set limits, and spend safely online with disposable virtual cards.',
+  },
+  {
+    icon: <TrendingUp className="h-10 w-10 text-primary" />,
+    title: 'Wealth & Investing',
+    description: 'Invest in stocks, crypto, and commodities from as little as $1. Build your portfolio and grow your wealth, all from one app.',
   },
 ];
 
@@ -25,10 +25,10 @@ export default function Services() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Everything You Need to Be Financially Healthy
+            A New World of Financial Control
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Discover a world of financial services designed for your modern life.
+            From daily spending and saving, to investing and traveling, Revolut gives you the tools to take control of your financial life.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">

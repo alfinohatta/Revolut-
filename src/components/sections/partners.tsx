@@ -1,10 +1,10 @@
 const partners = [
-  { name: 'Partner A', logo: <svg className="w-full h-8 text-muted-foreground" fill="currentColor" viewBox="0 0 100 30"><text x="50" y="20" textAnchor="middle" fontSize="12">PARTNER A</text></svg> },
-  { name: 'Partner B', logo: <svg className="w-full h-8 text-muted-foreground" fill="currentColor" viewBox="0 0 100 30"><text x="50" y="20" textAnchor="middle" fontSize="12">PARTNER B</text></svg> },
-  { name: 'Partner C', logo: <svg className="w-full h-8 text-muted-foreground" fill="currentColor" viewBox="0 0 100 30"><text x="50" y="20" textAnchor="middle" fontSize="12">PARTNER C</text></svg> },
-  { name: 'Partner D', logo: <svg className="w-full h-8 text-muted-foreground" fill="currentColor" viewBox="0 0 100 30"><text x="50" y="20" textAnchor="middle" fontSize="12">PARTNER D</text></svg> },
-  { name: 'Partner E', logo: <svg className="w-full h-8 text-muted-foreground" fill="currentColor" viewBox="0 0 100 30"><text x="50" y="20" textAnchor="middle" fontSize="12">PARTNER E</text></svg> },
-  { name: 'Partner F', logo: <svg className="w-full h-8 text-muted-foreground" fill="currentColor" viewBox="0 0 100 30"><text x="50" y="20" textAnchor="middle" fontSize="12">PARTNER F</text></svg> },
+  { name: 'Visa', logo: <div className="text-2xl font-bold text-muted-foreground">VISA</div> },
+  { name: 'Mastercard', logo: <div className="text-2xl font-bold text-muted-foreground">Mastercard</div> },
+  { name: 'Google Pay', logo: <div className="text-2xl font-bold text-muted-foreground">Google Pay</div> },
+  { name: 'Apple Pay', logo: <div className="text-2xl font-bold text-muted-foreground">Apple Pay</div> },
+  { name: 'Stripe', logo: <div className="text-2xl font-bold text-muted-foreground">Stripe</div> },
+  { name: 'Adyen', logo: <div className="text-2xl font-bold text-muted-foreground">Adyen</div> },
 ];
 
 export default function Partners() {
@@ -13,10 +13,10 @@ export default function Partners() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Trusted by Leading Companies
+            Integrated with the Best in the Industry
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We partner with the best to bring you a world-class financial experience.
+            Our strong partnerships with global leaders in finance and technology enable us to provide a seamless and secure experience.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-6 items-center">
