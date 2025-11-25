@@ -7,14 +7,14 @@ export default function Careers() {
       <div className="container">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Join a Team That's Building Tomorrow
+            Help Us Build the Future of Finance
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            We are a collective of thinkers, builders, and innovators on a mission to create a better financial world. If you thrive on solving complex problems and want to build products that have a real, positive impact on millions, Revolut is the place for you.
+            We're a team of passionate and ambitious people on a mission to change the way the world does money. If you're driven, curious, and want to make a real impact, we want to hear from you. Explore our open roles and join the financial revolution.
           </p>
           <div className="mt-10">
             <Button size="lg" asChild>
-              <Link href="#">View Current Openings</Link>
+              <Link href="#">Explore Open Roles</Link>
             </Button>
           </div>
         </div>

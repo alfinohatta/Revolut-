@@ -1,21 +1,21 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Landmark, ShieldCheck, TrendingUp } from 'lucide-react';
+import { Globe, LineChart, Lock } from 'lucide-react';
 
 const services = [
   {
-    icon: <Landmark className="h-10 w-10 text-primary" />,
-    title: 'Unified Global Accounts',
-    description: 'A single account for all your financial needs. Hold multiple currencies, get local bank details in different countries, and manage your money as if you were a local, no matter where you are.',
+    icon: <Globe className="h-10 w-10 text-primary" />,
+    title: 'Global Spending & Transfers',
+    description: 'Get a multi-currency account to spend abroad in over 150 currencies with the real exchange rate. Send money internationally with low, transparent fees. It’s your money, border-free.',
   },
   {
-    icon: <TrendingUp className="h-10 w-10 text-primary" />,
-    title: 'Effortless Wealth Creation',
-    description: 'Invest in stocks, commodities, and digital assets with just a few taps. We provide the tools and access you need to start building wealth on your own terms, with low fees and no complexity. Capital at risk.',
+    icon: <LineChart className="h-10 w-10 text-primary" />,
+    title: 'Trading & Investments',
+    description: 'Start building your wealth from just $1. Invest in stocks, crypto, and commodities effortlessly. We provide the tools and insights to help you make smarter investment decisions. Capital at risk.',
   },
   {
-    icon: <ShieldCheck className="h-10 w-10 text-primary" />,
-    title: 'Advanced Fraud Prevention',
-    description: 'Our award-winning security systems work around the clock to protect your account. With features like disposable virtual cards and instant transaction alerts, you have total control over your financial safety.',
+    icon: <Lock className="h-10 w-10 text-primary" />,
+    title: 'Uncompromising Security',
+    description: "Your security is our top priority. We use cutting-edge fraud protection systems, customizable security features like freezable cards, and disposable virtual cards for your peace of mind.",
   },
 ];
 
@@ -25,10 +25,10 @@ export default function Services() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Finance, Re-engineered
+            One App, All Things Money
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We have dismantled the complexities of traditional banking to offer a suite of intuitive, powerful tools. Everything you need, all in one place.
+            From everyday spending to long-term investing, we've engineered a suite of services to give you complete financial control.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">

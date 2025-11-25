@@ -4,17 +4,17 @@ export default function Contact() {
       <div className="container">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Get in Touch
+            We're Here to Help
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            The fastest way to get help with your account is through our 24/7 in-app chat with a dedicated support agent. For other inquiries, please use the appropriate email address below.
+            For account holders, the best way to reach us is through our secure in-app chat, available 24/7. For partnership or media inquiries, please contact the relevant team below.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8">
-            <a href="mailto:media@revolut.com" className="text-xl font-semibold text-primary hover:underline">
-              media@revolut.com
+            <a href="mailto:press@revolut.com" className="text-xl font-semibold text-primary hover:underline">
+              press@revolut.com
             </a>
-            <a href="mailto:bd@revolut.com" className="text-xl font-semibold text-primary hover:underline">
-              bd@revolut.com
+            <a href="mailto:partnerships@revolut.com" className="text-xl font-semibold text-primary hover:underline">
+              partnerships@revolut.com
             </a>
           </div>
         </div>

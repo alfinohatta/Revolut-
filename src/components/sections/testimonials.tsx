@@ -3,19 +3,19 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    quote: "Switching my freelance business to Revolut cut my international payment fees by 90%. The multi-currency accounts are a game-changer for anyone with global clients.",
-    name: "Marcus Holloway",
-    title: "UX Consultant",
+    quote: "Revolut has completely transformed how I handle my finances while traveling. The exchange rates are unbeatable, and having a local account in multiple countries is incredible.",
+    name: "Alex Thompson",
+    title: "Digital Nomad & Photographer",
   },
   {
-    quote: "The single-use virtual cards are my go-to for online shopping. It's a simple feature that provides incredible peace of mind against data breaches. I feel so much safer.",
-    name: "Jia Li",
-    title: "E-commerce Entrepreneur",
+    quote: "The budgeting tools are so intuitive. I finally feel in control of my spending. Plus, the disposable virtual cards make me feel so much more secure when shopping online.",
+    name: "Samantha Ruiz",
+    title: "Freelance Graphic Designer",
   },
   {
-    quote: "As a family, we use Revolut Junior to teach our kids about money. They love having their own card, and we love the control and visibility it gives us over their spending.",
-    name: "David Chen",
-    title: "Parent & Software Engineer",
+    quote: "Investing in stocks used to feel so intimidating, but Revolut makes it incredibly easy and accessible. I started with a small amount and have been growing my portfolio ever since.",
+    name: "Ben Carter",
+    title: "Student & Aspiring Investor",
   },
 ];
 
@@ -25,10 +25,10 @@ export default function Testimonials() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Real Stories, Real Impact
+            Loved by Millions, Worldwide
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Our greatest achievements are the financial goals our customers reach. We are proud to be a part of their journey.
+            Don't just take our word for it. Hear from customers who are using Revolut to build a better financial future.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

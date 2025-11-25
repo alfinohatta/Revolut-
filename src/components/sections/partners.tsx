@@ -4,7 +4,7 @@ const partners = [
   { name: 'Google Pay', logo: <div className="text-2xl font-bold text-muted-foreground">Google Pay</div> },
   { name: 'Apple Pay', logo: <div className="text-2xl font-bold text-muted-foreground">Apple Pay</div> },
   { name: 'Stripe', logo: <div className="text-2xl font-bold text-muted-foreground">Stripe</div> },
-  { name: 'Adyen', logo: <div className="text-2xl font-bold text-muted-foreground">Adyen</div> },
+  { name: 'Modulr', logo: <div className="text-2xl font-bold text-muted-foreground">Modulr</div> },
 ];
 
 export default function Partners() {
@@ -13,10 +13,10 @@ export default function Partners() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Powering Global Commerce Together
+            A Network of Trust and Innovation
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We collaborate with leading technology and financial infrastructure providers to ensure a seamless, secure, and universally compatible payment experience for all our users.
+            We partner with world-class financial and technology leaders to deliver a secure, reliable, and seamless experience. Our ecosystem is built on a foundation of trust and collaboration.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-6 items-center">

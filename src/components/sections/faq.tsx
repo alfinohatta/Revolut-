@@ -7,20 +7,20 @@ import {
 
 const faqs = [
   {
-    question: 'Is Revolut a real bank?',
-    answer: 'In many regions, yes. Revolut Bank UAB is a licensed bank in the European Union. In other regions like the UK and US, we operate as a financial technology company under specific regulations, using partner banks to hold customer funds via safeguarding.',
+    question: 'How is Revolut regulated?',
+    answer: 'Revolut is a licensed bank in the European Economic Area, regulated by the Bank of Lithuania. In other regions, we partner with licensed banks and are regulated by local authorities to ensure your funds are safeguarded and our services comply with all requirements.',
   },
   {
-    question: 'How do you make money if your fees are so low?',
-    answer: 'Our business model is diversified. We generate revenue from subscription fees (Premium and Metal), payment processing fees for businesses, interchange fees from card transactions, and providing ancillary services like insurance and wealth management.',
+    question: 'Are my deposits protected?',
+    answer: 'Yes. In the EEA, eligible deposits are protected by the Lithuanian State Company "Deposit and Investment Insurance". In other regions like the UK and US, your money is protected through safeguarding at our partner banks.',
   },
   {
-    question: 'Can I use Revolut to get paid by my employer?',
-    answer: 'Absolutely. You can receive your salary directly into your Revolut account. Simply provide your employer with your local account details (like an IBAN for Europe or account/routing number for the US), which you can find in the app.',
+    question: 'How does currency exchange work?',
+    answer: "We offer foreign exchange at the interbank exchange rate, which is the rate banks use to trade with each other. We add a small, transparent fee on weekends and for certain currencies, which you'll always see before you confirm a transaction.",
   },
   {
-    question: 'What does it mean that the value of investments can go down?',
-    answer: 'This is a fundamental principle of investing, often referred to as market risk. Unlike cash in a savings account, the value of stocks, commodities, or cryptocurrencies fluctuates based on market demand. It is possible to lose some or all of your initial investment.',
+    question: 'What happens if I lose my card?',
+    answer: 'You can instantly freeze your card in the Revolut app to prevent any unauthorized transactions. You can then unfreeze it if you find it, or order a new one directly from the app. You can also use virtual cards while you wait for your new physical card to arrive.',
   },
 ];
 
@@ -30,10 +30,10 @@ export default function Faq() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Frequently Asked Questions
+            Your Questions, Answered
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Clarity and transparency are core to our mission. Here are straightforward answers to some common inquiries.
+            We believe in complete transparency. Here are some of the most common questions we get about our services.
           </p>
         </div>
         <div className="max-w-3xl mx-auto">
