@@ -5,22 +5,22 @@ import Link from 'next/link';
 
 const events = [
   {
-    title: 'SIGGRAPH for Finance',
+    title: 'SIGGRAPH: Finance Keynote',
     date: 'March 10, 2025',
     location: 'Online',
-    description: 'Join our digital keynote where lead architects will demo the next-gen rendering engine for financial tools and discuss the future of decentralized, 3D banking.',
+    description: 'A deep dive into our next-gen financial rendering pipeline. We’ll showcase our path-tracing technology and discuss the future of decentralized, photorealistic banking.',
   },
   {
-    title: 'Revolut 3D: Dev Day',
+    title: 'Revolut 3D: Shader Workshop',
     date: 'April 22, 2025',
     location: 'Berlin, Germany',
-    description: 'A hands-on workshop for developers. Get direct access to our APIs, learn to build financial models on our platform, and collaborate with our core rendering team.',
+    description: 'A hands-on workshop for developers. Learn to write custom shaders for financial instruments, access our material graph, and collaborate with our core rendering team.',
   },
   {
-    title: 'Global Asset Projection Workshop',
+    title: 'Global Asset Projection in VR',
     date: 'May 05, 2025',
     location: 'Virtual Reality',
-    description: 'A practical VR workshop for digital nomads and global citizens. Learn to project and manage multi-currency assets and optimize your financial models in real-time.',
+    description: 'A VR-native workshop on managing multi-currency assets. Learn to manipulate financial data with 6DoF, and optimize asset allocation in a fully immersive environment.',
   },
 ];
 
@@ -30,10 +30,10 @@ export default function Events() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Model, Texture, and Animate with Us
+            Join Our Technical Symposiums
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We host events from global tech demos to hands-on modeling workshops. Join our community to learn from experts, share your builds, and sculpt the future of finance.
+            From tech demos on advanced rendering to hands-on shader-writing workshops, our events are for those who want to sculpt the future of finance.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -57,7 +57,7 @@ export default function Events() {
               </CardContent>
               <CardFooter>
                 <Button variant="outline" className="w-full" asChild>
-                  <Link href="#">View Blueprint</Link>
+                  <Link href="#">View Technical Brief</Link>
                 </Button>
               </CardFooter>
             </Card>

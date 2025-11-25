@@ -13,10 +13,10 @@ export default function Partners() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            A Render Farm of Trust and Innovation
+            Our Distributed Rendering Network
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We collaborate with premier financial and technology engines to render a secure, high-fidelity, and seamless experience. Our digital ecosystem is built on a mesh of trust and high-performance APIs.
+            We partner with a distributed network of core technology and financial engines. This allows us to offload complex rendering tasks, ensuring every transaction is processed with maximum fidelity and security through a robust API pipeline.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-6 items-center">

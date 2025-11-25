@@ -5,46 +5,46 @@ import Link from 'next/link';
 
 const pricingTiers = [
   {
-    name: 'Standard Mesh',
+    name: 'Wireframe Model',
     price: 'Free',
     frequency: '',
-    description: 'A low-poly framework for your essential financial rendering.',
+    description: 'A foundational low-poly structure for your financial world.',
     features: [
-      'Basic multi-currency wireframe',
-      'Standard-definition global spending',
-      'Commission-free stock trading (vertex limits apply)',
-      'Basic analytical rendering tools',
+      'Basic geometric primitives for accounts',
+      'Flat-shaded global transactions',
+      'Limited subdivision surface trading',
+      'Vertex-snapping analytics tools',
     ],
-    cta: 'Start Building',
+    cta: 'Construct Wireframe',
   },
   {
-    name: 'HD Texture Pack',
+    name: 'Textured UV Map',
     price: '$7.99',
     frequency: '/month',
-    description: 'Upgrade your financial world with high-resolution textures.',
+    description: 'Apply detailed texture maps and shaders to your assets.',
     features: [
-      'All Standard features, plus:',
-      'Higher resolution for no-fee currency exchange',
-      'Procedurally generated travel insurance textures',
-      'Priority rendering in support queues',
-      'Exclusive metallic card shaders',
+      'All Wireframe features, plus:',
+      'High-resolution procedural textures for currencies',
+      'Normal mapping for detailed travel insurance',
+      'Anisotropic filtering for support queues',
+      'Physically-based metallic card materials',
     ],
-    cta: 'Apply HD Textures',
+    cta: 'Apply Textures',
     featured: true,
   },
   {
-    name: 'Real-Time Ray Tracing',
+    name: 'Path-Traced Render',
     price: '$16.99',
     frequency: '/month',
-    description: 'The ultimate immersive experience with photorealistic lighting.',
+    description: 'The definitive photorealistic experience with full light simulation.',
     features: [
-      'All HD features, plus:',
-      'A solid 18g ray-traced metal card',
-      'Dynamic reflections (cashback) on all payments',
-      'Unlimited, un-throttled stock trading simulation',
-      'Global illumination for you and a friend in airport lounges',
+      'All Textured features, plus:',
+      'A solid 18g card with subsurface scattering',
+      'Caustic reflections (cashback) on all transactions',
+      'Unlimited, non-throttled market simulations',
+      'Global illumination for you and a guest in airport lounges',
     ],
-    cta: 'Enable Ray Tracing',
+    cta: 'Enable Path Tracing',
   },
 ];
 
@@ -54,10 +54,10 @@ export default function Pricing() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Choose Your Rendering Fidelity
+            Define Your Level of Detail (LOD)
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Transparent pricing for your financial engine. No hidden polygons. Select a plan that defines the resolution of your financial universe.
+            Choose the rendering complexity that matches your financial ambition. From basic geometry to full path-traced photorealism.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
