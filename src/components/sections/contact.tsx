@@ -4,14 +4,17 @@ export default function Contact() {
       <div className="container">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            We're Here to Help, 24/7
+            Connect With Our Team
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            Have a question or need assistance? Our award-winning customer support team is available around the clock directly within the Revolut app. For business, press, or other specific inquiries, please reach out to the appropriate email below. We're always ready to connect.
+            For all account-related inquiries, our dedicated support specialists are available 24/7 via the secure in-app chat. For partnership, media, or corporate inquiries, please direct your correspondence to the relevant department below.
           </p>
-          <div className="mt-8 flex justify-center gap-8">
-            <a href="mailto:support@revolut.com" className="text-xl font-semibold text-primary hover:underline">
-              support@revolut.com
+          <div className="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8">
+            <a href="mailto:press@revolut.com" className="text-xl font-semibold text-primary hover:underline">
+              press@revolut.com
+            </a>
+            <a href="mailto:partnerships@revolut.com" className="text-xl font-semibold text-primary hover:underline">
+              partnerships@revolut.com
             </a>
           </div>
         </div>

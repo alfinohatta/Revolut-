@@ -4,18 +4,18 @@ import { CreditCard, Landmark, Coins, Globe, ShieldCheck, TrendingUp } from 'luc
 const services = [
   {
     icon: <Globe className="h-10 w-10 text-primary" />,
-    title: 'Global Payments',
-    description: 'Pay and get paid around the world without the terrible exchange rates. Hold over 30 currencies and transfer money to other Revolut users instantly, for free.',
+    title: 'Borderless Transactions',
+    description: 'Effortlessly hold, exchange, and send over 30 currencies at market-leading rates. Pay like a local, send money to friends instantly, and receive payments from anywhere without friction.',
   },
   {
     icon: <TrendingUp className="h-10 w-10 text-primary" />,
-    title: 'Smarter Investing',
-    description: 'Start building your wealth from just $1. Invest in thousands of stocks, crypto, and commodities with low, transparent fees. Your portfolio, all in one place. Capital at risk.',
+    title: 'Democratized Investing',
+    description: 'Access global equity markets, cryptocurrencies, and commodities from a single interface. With fractional shares, you can start building a diverse portfolio with any amount. Capital at risk.',
   },
   {
     icon: <ShieldCheck className="h-10 w-10 text-primary" />,
-    title: 'Ultimate Security',
-    description: 'Control your financial life with award-winning security features. Freeze your cards, set spending limits, and use single-use virtual cards for secure online shopping.',
+    title: 'Proactive Security Control',
+    description: 'Take command of your card security. Instantly freeze and unfreeze cards, set granular spending limits, and generate single-use virtual cards for ultimate protection during online checkouts.',
   },
 ];
 
@@ -25,10 +25,10 @@ export default function Services() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Everything You Need for Your Money
+            A Smarter Financial Toolkit
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We're more than just an account. We're a complete toolkit for your financial life, giving you control and visibility you've never had before.
+            Your financial life is multifaceted. Your financial app should be too. We provide a suite of powerful, integrated tools designed to give you clarity and control.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">

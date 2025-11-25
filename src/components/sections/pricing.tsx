@@ -8,43 +8,43 @@ const pricingTiers = [
     name: 'Standard',
     price: 'Free',
     frequency: '',
-    description: 'The essential features for everyday financial wellness.',
+    description: 'Core tools for daily financial management and global spending.',
     features: [
-      'Free multi-currency account',
-      'Spend globally with great exchange rates',
-      'Commission-free stock trading (1 trade/month)',
-      'Basic budgeting and analytics tools',
+      'Fee-free multicurrency account',
+      'Spend in 150+ currencies at the interbank rate',
+      'Limited commission-free stock trading',
+      'Automated budgeting and spending analytics',
     ],
-    cta: 'Get Standard',
+    cta: 'Start with Standard',
   },
   {
     name: 'Premium',
     price: '$7.99',
     frequency: '/month',
-    description: 'Elevate your finances with enhanced features and global benefits.',
+    description: 'For the frequent traveler and savvy investor.',
     features: [
-      'Everything in Standard, plus:',
-      'Unlimited fee-free currency exchange (weekdays)',
-      'Global travel and medical insurance',
-      'Discounted airport lounge access',
-      '5 commission-free stock trades/month',
+      'All Standard features, plus:',
+      'Higher limits on fee-free currency exchange',
+      'Comprehensive overseas travel and medical insurance',
+      'Priority customer support',
+      'Increased commission-free stock trades',
     ],
-    cta: 'Choose Premium',
+    cta: 'Upgrade to Premium',
     featured: true,
   },
   {
     name: 'Metal',
     price: '$16.99',
     frequency: '/month',
-    description: 'The ultimate experience with exclusive rewards and limits.',
+    description: 'The definitive Revolut experience with exclusive rewards.',
     features: [
-      'Everything in Premium, plus:',
-      'Contactless 18g metal card',
-      'Up to 1% cashback on all spending',
-      '10 commission-free stock trades/month',
-      'Car rental excess insurance',
+      'All Premium features, plus:',
+      'Exquisitely crafted 18g metal card',
+      'Generous cashback on all card payments',
+      'Highest limits for trades and exchanges',
+      'Complimentary airport lounge access',
     ],
-    cta: 'Go Metal',
+    cta: 'Experience Metal',
   },
 ];
 
@@ -54,10 +54,10 @@ export default function Pricing() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Find the Perfect Plan for You
+            A Plan for Every Financial Journey
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Whether you're just starting out or looking for premium financial tools, we have a transparently priced plan designed to match your ambitions. No hidden fees, ever.
+            Our pricing is as transparent as our exchange rates. Choose the plan that aligns with your lifestyle and financial goals, with the freedom to upgrade anytime.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

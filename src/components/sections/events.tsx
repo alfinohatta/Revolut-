@@ -5,22 +5,22 @@ import Link from 'next/link';
 
 const events = [
   {
-    title: 'Future of Finance: Web3 & DeFi',
-    date: 'November 12, 2024',
-    location: 'Online Webinar',
-    description: 'Dive deep into the world of decentralized finance and Web3 with our leading product managers. Explore how these technologies are shaping the next generation of financial services.',
+    title: 'DeFi Decoded: A Masterclass',
+    date: 'December 05, 2024',
+    location: 'Virtual Livestream',
+    description: 'Join our Head of Crypto for a comprehensive breakdown of decentralized finance. We will cover staking, liquidity pools, and the future of on-chain assets.',
   },
   {
-    title: 'Revolut Innovators Meetup: London',
-    date: 'November 28, 2024',
-    location: 'London, UK',
-    description: 'Connect with fellow Revolut power-users and our development team. Get hands-on with unreleased features and help shape the future of the Revolut app.',
+    title: 'Founder Series: Scaling a Fintech',
+    date: 'December 18, 2024',
+    location: 'New York, NY',
+    description: 'An intimate evening with our CEO. Hear the unfiltered story of Revolut\'s growth, the challenges faced, and the vision for the next decade of financial innovation.',
   },
   {
-    title: 'Global Payments Masterclass',
-    date: 'December 15, 2024',
-    location: 'Virtual Workshop',
-    description: 'A practical workshop for freelancers and small businesses on optimizing international payments, minimizing fees, and managing multi-currency accounts effectively.',
+    title: 'Workshop: Cross-Border Business',
+    date: 'January 22, 2025',
+    location: 'Online Workshop',
+    description: 'A hands-on session for entrepreneurs and freelancers. Learn strategies to manage international clients, optimize currency exchange, and streamline global payroll with Revolut Business.',
   },
 ];
 
@@ -30,10 +30,10 @@ export default function Events() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Where Finance Meets the Future
+            Connecting Minds, Shaping Finance
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Join our exclusive events to gain insights from industry leaders, network with innovators, and get a firsthand look at the future we're building.
+            Engage with our team, industry pioneers, and fellow community members at our curated events. Let's discuss, debate, and design the future of money, together.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -57,7 +57,7 @@ export default function Events() {
               </CardContent>
               <CardFooter>
                 <Button variant="outline" className="w-full" asChild>
-                  <Link href="#">Reserve Your Spot</Link>
+                  <Link href="#">Learn More & RSVP</Link>
                 </Button>
               </CardFooter>
             </Card>

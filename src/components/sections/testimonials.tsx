@@ -3,19 +3,19 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    quote: "I used to dread sending money to my family overseas. The fees were outrageous. With Revolut, it's instant, almost free, and I know exactly how much they'll receive. It's a lifesaver.",
-    name: "Marco Bianchi",
-    title: "Freelance Designer",
+    quote: "As a digital nomad, Revolut is indispensable. I manage five different currency balances seamlessly and the travel insurance saved me when my flight was cancelled. I never leave home without it.",
+    name: "Elena Vasi",
+    title: "Remote Developer",
   },
   {
-    quote: "Revolut isn't just a bank, it's my financial command center. Budgeting, saving vaults, stock trading... I manage my entire financial life from this one app. The control it gives me is unparalleled.",
-    name: "Samantha Jones",
-    title: "Marketing Manager",
+    quote: "I finally dipped my toes into stock investing thanks to Revolut. The app made it so simple and accessible. Watching my small investments grow has been incredibly empowering.",
+    name: "Ben Carter",
+    title: "Graphic Designer",
   },
   {
-    quote: "The metal card is more than just a cool gimmick; the cashback is a serious perk. I've earned back hundreds of dollars just by using my card for daily expenses. It's the best card I've ever had.",
-    name: "David Chen",
-    title: "Tech Entrepreneur",
+    quote: "The cashback from my Metal card covers my subscription fee and then some. It’s a no-brainer. The card feels amazing and the benefits are practical and valuable. Highly recommended.",
+    name: "Aisha Khan",
+    title: "Project Manager",
   },
 ];
 
@@ -25,10 +25,10 @@ export default function Testimonials() {
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight font-headline sm:text-4xl">
-            Real Stories from Our Community
+            From the People We Serve
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            We're proud to serve over 40 million customers. Here’s how Revolut is making a difference in their financial lives.
+            Our motivation comes from the success and satisfaction of our 40-million-strong global community. Here are some of their stories.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
